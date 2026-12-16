@@ -18,10 +18,7 @@ When I'm not coding, you can find me exploring new hardware platforms, tinkering
 
 | Category | Technologies |
 |----------|-------------|
-| Embedded & Hardware | C, C++, Python, Arduino, ESP32, STM32, Raspberry Pi, VHDL, Verilog, PCB Design |
-| AI & Software | Python, TensorFlow, PyTorch, OpenAI API, LangChain, FastAPI, TypeScript, JavaScript |
-| IoT & Connectivity | MQTT, HTTP, WebSockets, BLE, Wi-Fi, AWS IoT, Node-RED |
-| Tools & Platforms | Git, GitHub, VS Code, PlatformIO, Arduino IDE, Vivado, Quartus, Docker, Vercel |
+|**VIBE CODER**|USING AGENTIC AI FOR LEARNING|
 
 ---
 
